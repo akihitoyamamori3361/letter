@@ -93,6 +93,9 @@
   .card .state { margin-top:14px; font-size:13px; letter-spacing:.2em; color:#a08c62; }
   .card.done .state { color:#4f968a; }
   .card.done .state::before { content:"✓ "; }
+.card .state.pre { visibility:hidden; }
+.card.done .state.pre { visibility:visible; }
+#cardBook.done .state { letter-spacing:.05em; line-height:1.9; }
   .thanks {
     display:none; margin:26px auto 0; width:min(84vw,360px);
     font-size:15px; line-height:2.15; letter-spacing:.06em; color:#efe4cb; text-align:left;
@@ -130,14 +133,14 @@
     <div class="card" id="cardGift" role="button" aria-label="LINEギフトを受け取る">
       <p class="tag">その一</p>
       <p class="name">LINEギフト</p>
-      <p class="state" data-before="タップして受け取る" data-after="受け取ります">タップして受け取る</p>
+      <p class="state pre" data-before="" data-after="受け取ります"></p>
     </div>
 
-    <div class="card" id="cardBook" role="button" aria-label="名言手帳を受け取る">
+    <div class="card" id="cardBook" role="button" aria-label="書籍を受け取る">
       <p class="tag">その二</p>
-      <p class="name">『名言手帳①』</p>
+      <p class="name">書籍</p>
       <p class="note">※こちらはセットのため、外せません。</p>
-      <p class="state" data-before="タップして受け取る" data-after="受け取ります">タップして受け取る</p>
+      <p class="state" data-before="タップして受け取る" data-after="ヤマト運輸からLINEにお届け先リクエストメッセージが届きます">タップして受け取る</p>
     </div>
 
     <div class="thanks" id="thanks">
